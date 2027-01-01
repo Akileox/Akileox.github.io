@@ -2,6 +2,7 @@
 title: "[이론] 3. MuZero"
 date: 2026-07-26
 categories: [Project]
+project: taskcraft
 tags: [taskcraft-theory, world-model, muzero, reinforcement-learning, robotics]
 excerpt: "복원 손실을 목적함수에서 아예 빼버리면 embodiment 정보가 새는 유인도 사라지는가라는 질문에서 출발해, MuZero가 representation/dynamics/prediction 세 함수를 MCTS와 어떻게 엮는지, 그리고 이게 1편 minimality 문제의 첫 반례 후보인 이유를 짚는다."
 ---

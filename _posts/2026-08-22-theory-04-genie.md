@@ -2,6 +2,7 @@
 title: "[이론] 4. Genie"
 date: 2026-07-30
 categories: [Project]
+project: taskcraft
 tags: [taskcraft-theory, world-model, genie, reinforcement-learning, robotics]
 excerpt: "보상도 가치도 행동 라벨도 없는 순수 영상만으로 압축을 강제하는 방법을 묻는 데서 출발해, codebook 크기 자체를 병목으로 쓰는 Genie의 latent action을 정리하고 이게 taskcraft 가설에 가장 가까운 선행 실증인 이유를 짚는다."
 ---

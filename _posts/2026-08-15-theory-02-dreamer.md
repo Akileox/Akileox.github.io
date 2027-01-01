@@ -2,6 +2,7 @@
 title: "[이론] 2. Dreamer 계열"
 date: 2026-07-22
 categories: [Project]
+project: taskcraft
 tags: [taskcraft-theory, world-model, dreamer, reinforcement-learning, robotics]
 excerpt: "1편에서 VAE와 MDN-RNN이 완전히 분리 학습돼 오차를 관측으로 못 바로잡는다는 문제에서 출발해, posterior/prior를 KL로 정렬시키는 RSSM 구조와 actor-critic objective로 잠재 공간 안에서 상상으로 정책을 학습하는 Dreamer 계열을 정리하고 actor가 왜 embodiment-specific 디코더인지 taskcraft 가설과 연결한다."
 ---

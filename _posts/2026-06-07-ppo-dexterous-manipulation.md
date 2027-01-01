@@ -2,6 +2,7 @@
 title: "Dexterous Object Manipulation with PPO: Training Notes"
 date: 2026-06-07
 categories: [Project]
+project: rl-practice
 tags: [reinforcement-learning, ppo, isaac-lab, robotics, reward-shaping, curriculum-learning]
 excerpt: "Training a Shadow Hand in Isaac Lab to imitate human grasping from video: why tracking reward alone produces a hand that fakes contact, and the reward/curriculum design that fixes it."
 header:

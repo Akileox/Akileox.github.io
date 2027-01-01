@@ -13,6 +13,9 @@ layout: default
       {% if page.categories.first %}
       <a href="/blog/" class="post-single__cat cat-badge cat-badge--{{ cat }}">{{ page.categories.first }}</a>
       {% endif %}
+      {% if page.project %}{% assign pr = site.data.projects | where: "id", page.project | first %}
+      <a href="/blog/#project={{ page.project }}" class="project-badge">{{ pr.name | default: page.project }}</a>
+      {% endif %}
 
       <h1 class="post-single__title">{{ page.title }}</h1>
 
@@ -37,7 +40,7 @@ layout: default
 
     {% if page.paper_title %}
     <div class="paper-card">
-      <span class="paper-card__label">📄 이번 주 논문</span>
+      <span class="paper-card__label">📄 {% if page.project %}다루는 논문{% else %}이번 주 논문{% endif %}</span>
       <p class="paper-card__title"><a href="{{ page.paper_url }}" target="_blank" rel="noopener">{{ page.paper_title }}</a></p>
       <p class="paper-card__summary">{{ page.paper_summary }}</p>
     </div>

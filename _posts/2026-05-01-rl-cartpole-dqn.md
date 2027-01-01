@@ -2,6 +2,7 @@
 title: "Solving CartPole with Deep Q-Learning: Implementation Notes"
 date: 2026-05-01
 categories: [Project]
+project: rl-practice
 tags: [reinforcement-learning, dqn, pytorch, gymnasium, python]
 excerpt: "A ground-up DQN implementation for CartPole-v1: how experience replay and target networks make the difference between convergence and chaos, and what the hyperparameters actually do."
 header:

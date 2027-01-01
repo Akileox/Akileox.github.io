@@ -67,7 +67,7 @@ classes: wide
         {% endif %}
         <div class="blog-list-item__content">
           {% assign pcat = post.categories.first | downcase %}
-          <span class="cat-badge cat-badge--{{ pcat }}">{{ post.categories.first | default: "Post" }}</span>
+          <span class="cat-badge cat-badge--{{ pcat }}">{{ post.categories.first | default: "Post" }}</span>{% if post.project %}{% assign pr = site.data.projects | where: "id", post.project | first %}<span class="project-badge">{{ pr.name | default: post.project }}</span>{% endif %}
           <h3 class="blog-list-item__title">{{ post.title }}</h3>
           <p class="blog-list-item__excerpt">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
           <p class="blog-list-item__meta">{{ post.date | date: "%Y. %m. %d" }}</p>

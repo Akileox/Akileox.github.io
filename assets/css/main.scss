@@ -286,6 +286,37 @@ a, a:visited {
   &--default   { color: var(--text-muted); }
 }
 
+.project-badge {
+  display: inline-block;
+  margin-left: 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.blog-subfilter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: -1rem 0 2rem;
+
+  &[hidden] { display: none; }
+
+  &__btn {
+    padding: 0.3rem 0.75rem;
+    font-size: 0.78rem;
+    cursor: pointer;
+    color: var(--text-muted);
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+
+    span { opacity: 0.6; }
+    &.active { color: var(--accent); border-color: var(--accent); }
+  }
+}
+
 :root[data-theme="dark"] .cat-badge--daily { color: #fb7185; }
 :root[data-theme="dark"] .cat-badge--ai { color: #60a5fa; }
 

@@ -2,6 +2,7 @@
 title: "[이론] 9. Genie Envisioner"
 date: 2026-08-19
 categories: [Project]
+project: taskcraft
 tags: [taskcraft-theory, world-model, genie-envisioner, flow-matching, robotics]
 excerpt: "정책 학습뿐 아니라 시뮬레이션과 평가까지 하나의 영상 생성 world model로 통합할 수 있는가라는 질문에서 출발해, GE-Base/GE-Act/GE-Sim 세 컴포넌트로 이걸 실제로 구현한 Genie Envisioner를 정리하고 새 embodiment로 갈 때 무엇을 공유하고 무엇을 새로 배우는지 짚는다."
 ---

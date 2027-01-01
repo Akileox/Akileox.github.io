@@ -2,6 +2,7 @@
 title: "[이론] 1. World Model"
 date: 2026-07-18
 categories: [Project]
+project: taskcraft
 tags: [taskcraft-theory, world-model, reinforcement-learning, robotics]
 excerpt: "실제 환경과 매번 부딪히지 않고 미래를 예측하는 world model이 왜 필요한지부터, 압축된 상태 z_t 위에서 정의된 전이 모델이 실제로 어떻게 학습되는지, 그리고 그 z_t에 무엇이 담기는지를 taskcraft 질문과 연결해 짚는다."
 ---

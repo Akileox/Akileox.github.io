@@ -2,6 +2,7 @@
 title: "[이론] 10. NerveNet"
 date: 2026-08-23
 categories: [Project]
+project: taskcraft
 tags: [taskcraft-theory, graph-neural-network, nervenet, morphology, robotics]
 excerpt: "지금까지는 인코더가 영상에서 무엇을 뽑을지만 물었다. NerveNet은 축을 바꿔 몸 구조 자체를 그래프로 표현하고, 관절 종류별로 가중치를 공유하는 정책이 왜 관절 수가 다른 몸에도 zero-shot으로 적용되는지를 짚고 taskcraft의 디코더 설계 질문에 대안을 준다."
 ---

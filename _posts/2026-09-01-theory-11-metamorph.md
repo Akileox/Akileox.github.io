@@ -2,6 +2,7 @@
 title: "[이론] 11. MetaMorph"
 date: 2026-08-27
 categories: [Project]
+project: taskcraft
 tags: [taskcraft-theory, transformer, metamorph, morphology, reinforcement-learning, robotics]
 excerpt: "몸 구조에 대한 사전 지식을 사람이 미리 그래프로 정해주지 않고 모델이 스스로 알아내게 할 수 있을까라는 질문에서 출발해, 로봇 모듈을 트랜스포머 토큰으로 넣어 self-attention이 몸 구조 관계를 학습하게 만드는 MetaMorph를 NerveNet과 대비해 정리한다."
 ---

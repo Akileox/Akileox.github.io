@@ -25,12 +25,21 @@ classes: wide
     <button class="blog-filter__btn" data-filter="AI">AI</button>
   </div>
 
+  <!-- Project 하위 분류 (_data/projects.yml) -->
+  <div class="blog-subfilter" id="project-filter" hidden>
+    <button class="blog-subfilter__btn active" data-project="all">All projects</button>
+    {% for pr in site.data.projects %}{% assign pr_posts = site.posts | where: "project", pr.id %}{% if pr_posts.size > 0 %}
+    <button class="blog-subfilter__btn" data-project="{{ pr.id }}">{{ pr.name }} <span>{{ pr_posts.size }}</span></button>
+    {% endif %}{% endfor %}
+  </div>
+
   <!-- Post List -->
   <div class="blog-list" id="blog-list">
     {% for post in site.posts %}
     <a href="{{ post.url | relative_url }}"
        class="blog-list-item"
-       data-category="{{ post.categories.first }}">
+       data-category="{{ post.categories.first }}"
+       data-project="{{ post.project }}">
       {% if post.header.teaser %}
       <div class="blog-list-item__img">
         <img src="{{ post.header.teaser | relative_url }}" alt="{{ post.title }}">
@@ -38,7 +47,7 @@ classes: wide
       {% endif %}
       <div class="blog-list-item__content">
         {% assign pcat = post.categories.first | downcase %}
-        <span class="cat-badge cat-badge--{{ pcat }}">{{ post.categories.first | default: "Post" }}</span>
+        <span class="cat-badge cat-badge--{{ pcat }}">{{ post.categories.first | default: "Post" }}</span>{% if post.project %}{% assign pr = site.data.projects | where: "id", post.project | first %}<span class="project-badge">{{ pr.name | default: post.project }}</span>{% endif %}
         <h2 class="blog-list-item__title">{{ post.title }}</h2>
         <p class="blog-list-item__excerpt">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
         <p class="blog-list-item__meta">{{ post.date | date: "%Y. %m. %d" }}</p>
@@ -51,21 +60,29 @@ classes: wide
 
 <script>
   const btns = document.querySelectorAll('.blog-filter__btn');
+  const subBtns = document.querySelectorAll('.blog-subfilter__btn');
+  const subBar = document.getElementById('project-filter');
   const items = document.querySelectorAll('.blog-list-item');
 
-  btns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      btns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      const filter = btn.dataset.filter;
-      items.forEach(item => {
-        if (filter === 'all' || item.dataset.category === filter) {
-          item.style.display = 'flex';
-        } else {
-          item.style.display = 'none';
-        }
-      });
+  function applyFilter(category, project) {
+    btns.forEach(b => b.classList.toggle('active', b.dataset.filter === category));
+    subBtns.forEach(b => b.classList.toggle('active', b.dataset.project === project));
+    subBar.hidden = category !== 'Project';
+    items.forEach(item => {
+      const show = (category === 'all' || item.dataset.category === category)
+        && (project === 'all' || item.dataset.project === project);
+      item.style.display = show ? 'flex' : 'none';
     });
-  });
+  }
+
+  // 글의 프로젝트 배지가 /blog/#project=<id> 로 연결된다.
+  function applyHash() {
+    const id = (location.hash.match(/^#project=(.+)$/) || [])[1];
+    if (id && [...subBtns].some(b => b.dataset.project === id)) applyFilter('Project', id);
+  }
+
+  btns.forEach(b => b.addEventListener('click', () => applyFilter(b.dataset.filter, 'all')));
+  subBtns.forEach(b => b.addEventListener('click', () => applyFilter('Project', b.dataset.project)));
+  window.addEventListener('hashchange', applyHash);
+  applyHash();
 </script>

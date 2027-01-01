@@ -1,0 +1,8 @@
+# Project 카테고리의 하위 분류. 새 프로젝트는 여기에 한 줄 추가하고, 글 front matter에 `project: <id>`를 적는다.
+# categories에 넣지 않는 이유: permalink가 /:categories/:title/ 이라 기존 글 URL과 giscus 댓글 연결이 깨진다.
+- id: video-3d
+  name: "3D Video Generation"
+- id: taskcraft
+  name: "taskcraft"
+- id: rl-practice
+  name: "RL Practice"

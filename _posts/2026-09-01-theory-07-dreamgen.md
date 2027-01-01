@@ -2,6 +2,7 @@
 title: "[이론] 7. DreamGen"
 date: 2026-08-11
 categories: [Project]
+project: taskcraft
 tags: [taskcraft-theory, world-model, dreamgen, video-generation, robotics]
 excerpt: "표현도 보상도 아니라 행동 자체를, 영상 생성 모델로 시연 데이터를 불려서 얻을 수 있는가라는 질문에서 출발해, DreamGen의 LoRA 적응 + IDM pseudo-action 파이프라인을 정리하고 taskcraft가 이 규모를 왜 포기했는지를 짚는다."
 ---
