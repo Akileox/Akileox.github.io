@@ -33,11 +33,11 @@ classes: wide
       </div>
     </div>
 
-    <!-- TeamDJ LMS -->
+    <!-- math-qa-assistant -->
     <div class="project-row">
       <div class="project-row__status"><span class="status-badge status-badge--done">Completed</span></div>
       <div>
-        <h3 class="project-row__title">TeamDJ</h3>
+        <h3 class="project-row__title">math-qa-assistant</h3>
         <p class="project-row__desc">
           학원용 LMS(학습관리시스템) 웹사이트 제작.
         </p>
@@ -46,7 +46,7 @@ classes: wide
           <span class="project-row__tag">LMS</span>
         </div>
         <div class="project-row__links">
-          <a href="https://www.dongdongmath.com" target="_blank">Live →</a>
+          <a href="https://math-qa-demo.vercel.app" target="_blank">Live →</a>
         </div>
       </div>
     </div>
